@@ -4,7 +4,7 @@
 
 If you want to discuss your ideas please contact us:
 
-* E-Mail: [mailto:catroid@googlegroups.com]
+* E-Mail: [mailto:catrobat@googlegroups.com]
 
 = Project ideas =
 
@@ -251,4 +251,4 @@ for Catroid Application (.catroid) to Android Live Wallpaper. So your Catroid Ap
 
 == Your own project ideas ... ==
 
-'''''Please do not hesitate to bring forward your own ideas and discuss them with the Catroid team members at #catroid on Freenode or by contacting us via [mailto:catroid@googlegroups.com E-mail]!'''''
+'''''Please do not hesitate to bring forward your own ideas and discuss them with the Catroid team members at #catroid on Freenode or by contacting us via [mailto:catrobat@googlegroups.com E-mail]!'''''
