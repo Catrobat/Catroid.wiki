@@ -152,7 +152,7 @@ Attention! The user should be able to see the whole stage (all costumes!). Scali
 
 == Project: Separation IDE/Interpreter ==
 
-* Brief explanation:* At the moment, the Catroid IDE (think: GUI) and the Catroid Interpreter 
+'''Brief explanation:''' At the moment, the Catroid IDE (think: GUI) and the Catroid Interpreter 
 (think: Programm Logic) are very entangled. Our goal is to clearly separate those two components
 and have them communicate via an extensible, well defined, well designed API. One of the first
 steps will be to determine what belongs to the IDE and what to the Interpreter. Ultimately, 
@@ -160,7 +160,7 @@ by having the API as a contract we hope that writing different UIs against our I
 be made possible, but also rewriting the Interpreter for other platforms will be made easier, 
 as long as it strictly implements the API.
 
-* Expected results:* The Catroid IDE and Catroid Interpreter are separate from each other, 
+'''Expected results:''' The Catroid IDE and Catroid Interpreter are separate from each other, 
 a well designed and documented API for communication of the Interpreter with the IDE and 
 vice versa is defined.
 
@@ -169,7 +169,7 @@ vice versa is defined.
 
 == Project: Catroid Runtime in C/C++ ==
 
-* Brief explanation:* Catroid is an application written in pure Java using the Android API and [http://libgdx.badlogicgames.com libGDX]. This makes it hard to support other platforms (iOS, Symbian, Native Client, desktop operating systems etc.). This project aims to create a platform-independent runtime written in C/C++ which can execute Catroid applications. The runtime would act as a middleware using platform-dependent libraries (like OpenGL ES on Android and iOS) to execute Catroid projects as standalone applications. The runtime would also provide an interface to the Catroid Project Editor on Android (and possible future editors on other platforms).
+'''Brief explanation:''' Catroid is an application written in pure Java using the Android API and [http://libgdx.badlogicgames.com libGDX]. This makes it hard to support other platforms (iOS, Symbian, Native Client, desktop operating systems etc.). This project aims to create a platform-independent runtime written in C/C++ which can execute Catroid applications. The runtime would act as a middleware using platform-dependent libraries (like OpenGL ES on Android and iOS) to execute Catroid projects as standalone applications. The runtime would also provide an interface to the Catroid Project Editor on Android (and possible future editors on other platforms).
 
 '''Expected results:''' A rock-solid library written in C/C++ which is compatible with all major software platforms and operating systems by only minor modifications. The library must be capable of reading Catroid project files, executing and displaying them in the intended way by making use of platform libraries (at least OpenGL ES). The library must also provide an interface to load, execute and modify Catroid projects by platform software, notably the Catroid Project Editor on Android (JNI). The Catroid application for Android must be able to use this library instead of the existing Java code.
 
