@@ -40,7 +40,7 @@ manipulate music/sounds and add them to Catroid projects.
 '''Mentor:''' Thomas Rosmarin /Sercan Akpolat (irc/twitter: sercanakpolat) 
 
 
-== Project: Scratch -> Catroid converter ==
+== Project: Scratch &rarr; Catroid converter ==
 
 '''Brief explanation:''' Basically what we want from you is that you write a converter 
 for [http://scratch.mit.edu/ Scratch] Programms to Catroid projects. 
