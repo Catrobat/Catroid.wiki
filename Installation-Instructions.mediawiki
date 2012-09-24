@@ -1,0 +1,15 @@
+== Installation Instructions ==
+
+* To install the Catroid and [https://github.com/Catrobat/Paintroid Paintroid] apps on your Android phone, go to the [http://code.google.com/p/catroid/downloads/list Downloads] section (for Paintroid downloads, go [https://github.com/Catrobat/Paintroid/downloads here]), download the latest apk file, and install it on your phone.
+* Note: To make it possible to install it you first have to allow unknown application sources in Settings&rarr;Applications&rarr;Unknown sources on your Android device.
+* Make sure to uninstall any previous version of the apps first.
+
+== Sample Programs ==
+
+* You can download sample programs from [http://www.catroid.org/ Catroid.org] through the browser on your phone. If your browser supports it, after the download your phone should ask you whether you want to open the program in Catroid. 
+
+== System Requirements ==
+
+* Catroid and Paintroid should work on every phone running Android 2.2 or higher. 
+
+* '''NOTE:''' Catroid and Paintroid are still in an early stage of development. Therefore they have far less features than Scratch at the moment and may contain bugs! Please report all issues you find on [https://github.com/Catrobat/Catroid/issues our issue tracker].
