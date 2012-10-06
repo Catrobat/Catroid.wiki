@@ -1,10 +1,10 @@
 ==Public beta release 7 (2012-10-06)==
-* UI redesign to Android-actionbar and fragments
-* refactoring of brick handling
-* better performance especially on Android 4.x
+* UI redesign - supporting fragments, using Android actionbar for Android 4.x, and actionbarsherlock for devices with Android 2.2 and 2.3.x
+* refactoring of brick handling; added correct behavior for nesting loops
+* better performance in the "stage"
 * upload and download of projects is done in background, with notifications
 * a new xml-format for the catrobat programs was introduced
-* many bugfixes
+* many many many bugfixes
 
 ==Public beta release 6 (2012-3-10)==
 * Short version: Lots and lots of new stuff ;-) Please try it out!
