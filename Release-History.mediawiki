@@ -1,10 +1,10 @@
 ==Public beta release 7 (2012-10-06)==
-* UI redesign - supporting fragments, using Android actionbar for Android 4.x, and actionbarsherlock for devices with Android 2.2 and 2.3.x
-* refactoring of brick handling; added correct behavior for nesting loops
-* better performance in the "stage"
-* upload and download of projects is done in background, with notifications
-* a new xml-format for the catrobat programs was introduced
-* many many many bugfixes
+* UI: Redesign. Now using fragments, ActionBarSherlock for Pre-ICS devices. This was done as part of a Google Summer of Code 2012 project by our GSoC student [https://github.com/atermenji Artur Termenji]. Many thanks to him.
+* Fix: Better handling of the brick list. Added correct behaviour for nested loops.
+* Enhancement: Better performance in the Stage.
+* Enhancement: Upload and download of projects is now done in background, with notifications.
+* New: A new XML format for the Catrobat programs was introduced. '''Note:''' this means that all projects done with versions prior to 0.7.0 are not compatible with this release!
+* Many, many, many bugfixes. :)
 
 ==Public beta release 6 (2012-3-10)==
 * Short version: Lots and lots of new stuff ;-) Please try it out!
