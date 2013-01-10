@@ -1,17 +1,19 @@
 ## Read me first!
 
-This might not work with the most recent version (it's more of a gimmick, rather than a supported feature)! If it doesn't, please report on [our issue tracker](https://github.com/Catrobat/Catroid/issues).
+This might not work with the most recent version (it's more of a gimmick, rather than a supported feature)!
+
+**NOTE** This is ***NOT*** supported anymore! Please refer to [this guide](Catroid-without-Android-device) instead.
 
 
 ## Introduction
 
-With the Catroid Native PC Player its possible to execute the Catroid Stage without a real device. The Catroid Stage can not be executed on the Android emulator, because the emulator does not support OpenGL 2.0.
+With the Catroid Native PC Player its possible to execute the Catroid Stage without a real device. ~~The Catroid Stage can not be executed on the Android emulator, because the emulator does not support OpenGL 2.0.~~
 
 
 ## Details
 This is a step by step instruction how to execute the Stage on a Desktop PC. 
 
-* Set up the Catroid environment as usual (install Eclipse with Android and Mercurial Plugin)
+* Set up the Catroid environment as usual (install (Eclipse with Android Developer Tools)[http://developer.android.com/sdk/index.html])
 * Switch to the [NativeDesktop branch](https://github.com/Catrobat/Catroid/tree/NativeDesktop)
 * Go to File &rarr; Import &rarr; Existing Projects into Workspace
 * Choose the catroid folder in the workspace
