@@ -31,7 +31,7 @@ There are also PicSayPro and several PicSay Pro Font packages by the same compan
 
 
 = How to execute Catroid Programs without an Android Device =
-There is an experimental Project described at [[Catroid on your desktop PC|Catroid on your desktop PC]].
+There is an experimental Project described at [[Catroid without Android device|Catroid without Android Device]].
 
 
 = I have another question; where can I ask? =
