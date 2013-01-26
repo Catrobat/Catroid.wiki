@@ -1,4 +1,6 @@
+''''' NOTE THAT WE ARE CURRENTLY WORKING ON NEW IDEAS FOR GSoC 2013. Coming to you soon. ;-)'''''
 '''''These ideas are initially written down for Google Summer of Code 2012, but are a general source of inspiration for the many opportunities Catroid holds.'''''
+
 
 '''General knowledge prerequisites for all projects:''' JUnit & Robotium for test-driven development on Android devices (Catroid and Paintroid), Phpunit & Selenium for test-driven development of Web-related projects, Mercurial (revision control) for all projects
 
@@ -18,18 +20,6 @@ or characteristics like wind force or gravity.
 '''Expected results:''' to collect first experiences and to endorse a step by step integration in Catroid
 
 '''Mentor:''' Sercan Akpolat (irc/twitter: sercanakpolat)
-
-
-== Project: Music Composer for Catroid==
-
-'''Brief explanation:''' Create a supportive app for Catroid (like 
-Paintroid) to create new Sounds. It should help to create, mix and
-manipulate music/sounds and add them to Catroid projects.
-
-'''Expected results:''' A music composer app for Catroid
-
-'''Mentor:''' Sercan Akpolat (irc/twitter: sercanakpolat), Thomas Rosmarin  
-
 
 == Project: Enable to create simple multiplayer games (or other apps that need to communicate)==
 
@@ -103,17 +93,6 @@ for specific tags.
 '''Mentor:''' Alexander Gütler
 
 
-== Project: Drag & Drop in Pre-Stage==
-
-'''Brief explanation:''' This is quite interesting! What we want from you here is to implement a sort of preview for Catroid projects. Since the IDE just contains bricks you do not really know where your costumes are at the start. You always have to work with x and y coordinates...
-Which is not so user friendly. What you have to do is to make some sort of "PreviewStage", where users are able to move their costumes freely and Catroid  automatically updates the x and y coordinates in the bricks.
-Attention! The user should be able to see the whole stage (all costumes!). Scaling and turning costumes with one's fingers should also be supported.
-
-'''Expected results:''' User can open the Preview Stage, can then move around the Costumes, the  coordinates, scaling, and orientation of the costume are now updated. 
-
-'''Mentor:''' Sercan Akpolat (irc/twitter: sercanakpolat), David Reisenberger (irc: threesn)
-
-
 == Project: Catroid as a typeless programming language==
 
 '''Brief explanation:''' Basically all variables and constants should be able to hold any kind of data type, like in BYOB or, e.g., the programming Lisp
@@ -147,7 +126,7 @@ Attention! The user should be able to see the whole stage (all costumes!). Scali
 
 '''Expected results:''' It would allow to significantly reduce the amount of data that would be required to be sent for re-uploaded or remixed project. We could clearly communicate it to the user, e.g., by indicating in the properties or when an upload is attempted that the total project size in the local memory is 1.5 MB, but when uploading only 1.3 KB need to be transferred to our server. It would make re-uploading and remixing very attractive from the perspective of the bandwidth and time needed for uploading, both on the user's side but also on our server side. 
 
-'''Mentor:''' Daniel Burtscher
+'''Mentor:''' Sercan Akpolat(irc/twitter: sercanakpolat)
 
 
 == Project: Separation IDE/Interpreter ==
@@ -164,25 +143,7 @@ as long as it strictly implements the API.
 a well designed and documented API for communication of the Interpreter with the IDE and 
 vice versa is defined.
 
-'''Mentor:''' Anton Rieder / Daniel Burtscher
-
-
-== Project: Catroid Runtime in C/C++ ==
-
-'''Brief explanation:''' Catroid is an application written in pure Java using the Android API and [http://libgdx.badlogicgames.com libGDX]. This makes it hard to support other platforms (iOS, Symbian, Native Client, desktop operating systems etc.). This project aims to create a platform-independent runtime written in C/C++ which can execute Catroid applications. The runtime would act as a middleware using platform-dependent libraries (like OpenGL ES on Android and iOS) to execute Catroid projects as standalone applications. The runtime would also provide an interface to the Catroid Project Editor on Android (and possible future editors on other platforms).
-
-'''Expected results:''' A rock-solid library written in C/C++ which is compatible with all major software platforms and operating systems by only minor modifications. The library must be capable of reading Catroid project files, executing and displaying them in the intended way by making use of platform libraries (at least OpenGL ES). The library must also provide an interface to load, execute and modify Catroid projects by platform software, notably the Catroid Project Editor on Android (JNI). The Catroid application for Android must be able to use this library instead of the existing Java code.
-
-'''Mentor:''' Maximilian Fellner / Anton Rieder
-
-
-==Project: Tablet Integration==
-
-'''Brief explanation:''' Catroid was developed mainly for Android 2.x smartphones. Android tablets offer a lot more screen space than the smaller smartphones. While catroid is working fine on those devices, a lot of screen space is actually unused.
-
-'''Expected results:''' Catroid should be able to make use of large tablet screens while still working on older Android 2.x smartphones. We want this to be done using a clean design concept like fragments and the support library for compatibility with older phones. 
-
-'''Mentor:''' Peter Tielsch / Anton Rieder
+'''Mentor:''' Anton Rieder
 
 
 ==Project: Catroid as a Wireless Human Interface Device (gamepad, mouse, keyboard) for PCs==
@@ -193,17 +154,6 @@ vice versa is defined.
 '''Expected results:''' What we want from you here is quite similar to the LegoNXT/Quadcopter integration which is already implemented Catroid. We want special bricks which then let the user develop new funky Catroid HCI Applications.  Then a kid could develop a project that implements, e.g., a small script that activates this gamepad API brick when the kid turns the mobile phone 80 degrees to the right in landscape mode, simulating a wheel movement, and sensed through the position, acceleration and gyro sensors.
 
 '''Mentor:''' Sercan Akpolat (irc/twitter: sercanakpolat), David Reisenberger (irc: threesn)
-
-
-==Project: Catroid -> Live Wallpaper ==
-
-'''Brief explanation:''' We want from you a converter 
-for Catroid Application (.catroid) to Android Live Wallpaper. So your Catroid Application can also be used as an interactive Wallpaper for your Android device.
-
-'''Expected results:''' You get a Catroid App and convert it into a Android Live Wallpaper
-
-'''Mentor:''' Thomas Rosmarin
-
 
 ==Project: HTML5 IDE ==
 
@@ -222,7 +172,6 @@ for Catroid Application (.catroid) to Android Live Wallpaper. So your Catroid Ap
 
 '''Mentor:''' Wolfgang Slany 
 
-
 ==Project: Interactive remix genealogy viewer ==
 
 '''Brief explanation:''' Something similar to the interactive remix genealogy viewer for Scratch. See, e.g., http://scratch.mit.edu/projects/TheCreatorOfSoften/2343290/mods (click on the names in the graph to navigate through the genealogy).
@@ -239,15 +188,6 @@ for Catroid Application (.catroid) to Android Live Wallpaper. So your Catroid Ap
 '''Expected results:''' As described.  
 
 '''Mentor:''' Wolfgang Slany 
-
-
-==Project: Replace the current XML Serializer ==
-
-'''Brief explanation:''' We currently use the library XStream to serialize and deserialize the objects from xml. This library can easily generate xml from an object structure and also read this xml and fill this object structure with data. But there are some limitations with this library and  we need a special serializer/deserializer for Catroid.   
-
-'''Expected results:''' A special serializer/deserializer library for Catroid which generates and reads the Catroid XML files. A possibility to include a XML Converter which can read XMLs from older Versions of Catroid (e.g. with XSLT). In addition it should be possible to validate the generated XML files against an XML Schema. 
-
-'''Mentor:''' Daniel Burtscher / Anton Rieder
 
 == Your own project ideas ... ==
 
