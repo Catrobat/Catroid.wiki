@@ -1,5 +1,5 @@
 ''''' NOTE THAT WE ARE CURRENTLY WORKING ON NEW IDEAS FOR GSoC 2013. Coming to you soon. ;-)'''''
-'''''These ideas are initially written down for Google Summer of Code 2012, but are a general source of inspiration for the many opportunities Catroid holds.'''''
+
 
 
 '''General knowledge prerequisites for all projects:''' JUnit & Robotium for test-driven development on Android devices (Catroid and Paintroid), Phpunit & Selenium for test-driven development of Web-related projects, Mercurial (revision control) for all projects
