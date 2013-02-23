@@ -6,8 +6,12 @@ The [Android guide on using the emulator](http://developer.android.com/tools/dev
 
 This screenshot was taken with the SDK Tools 21.0.1. As you can see, it's very easy to enable GPU support for an Android Virtual Device (AVD). Simply tick the checkbox saying *Use Host GPU*.
 
+It seems like the project will work only on ARM processor emulation. Neither MIPS, nor x86 will not work. Android x86 emulator through Virtual Box seems also to fail to launch application.
+
 ![AVD with GPU support enabled](http://i.imgur.com/P3eiQ.png)
 
+To install program on your emulator simply run this command in shell:
+`%PATH_FOR_YOUR_SDK_FOLDER%\sdk\platform-tools\adb install %PATH_TO_APK_FILE%\catroid-0.7.0beta-1104-debug.apk`
 
 If you have any more questions you couldn't find an answer for on the aforementioned links, feel free to ask in [our Google Group](https://groups.google.com/forum/?fromgroups#!forum/catrobat)
 
