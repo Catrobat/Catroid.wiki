@@ -2,7 +2,7 @@
 
 
 
-'''General knowledge prerequisites for all projects:''' JUnit & Robotium for test-driven development on Android devices (Catroid and Paintroid), Phpunit & Selenium for test-driven development of Web-related projects, Mercurial (revision control) for all projects
+'''General knowledge prerequisites for all projects:''' JUnit & Robotium for test-driven development on Android devices (Catroid and Paintroid), Phpunit & Selenium for test-driven development of Web-related projects, Git (revision control) for all projects
 
 If you want to discuss your ideas please contact us:
 
