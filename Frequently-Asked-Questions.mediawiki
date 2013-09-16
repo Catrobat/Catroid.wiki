@@ -7,11 +7,11 @@ Please see the [[installation instructions|Installation Instructions]].
 
 
 = Where are projects uploaded to? =
-Catroid projects are uploaded to [http://www.catroid.org/ Catroid.org]
+Catroid projects are uploaded to [https://pocketcode.org/ pocketcode.org]
 
 
 = How can I add thumbnails to my uploaded projects? =
-You can create a thumbnail during execution of your program by pressing the back button and selecting "Screenshot". It will be used when you upload your project to [http://www.catroid.org/ Catroid.org]
+You can create a thumbnail during execution of your program by pressing the back button and selecting "Screenshot". It will be used when you upload your project to [https://pocketcode.org/ pocketcode.org]
 
 
 = Who is developing Catroid? =
