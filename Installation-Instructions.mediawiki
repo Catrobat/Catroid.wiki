@@ -6,7 +6,7 @@
 
 == Sample Programs ==
 
-* You can download sample programs from [http://www.catroid.org/ Catroid.org] through the browser on your phone. If your browser supports it, after the download your phone should ask you whether you want to open the program in Catroid. 
+* You can download sample programs from [https://pocketcode.org/ pocketcode.org] through the browser on your phone. If your browser supports it, after the download your phone should ask you whether you want to open the program in Pocket Code. 
 
 == System Requirements ==
 
