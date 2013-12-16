@@ -10,6 +10,6 @@
 
 == System Requirements ==
 
-* Catroid and Paintroid should work on every phone running Android 2.2 or higher. 
+* Catroid and Paintroid should work on every phone running Android 2.3 or higher. 
 
-* '''NOTE:''' Catroid and Paintroid are still in an early stage of development. Therefore they have far less features than Scratch at the moment and may contain bugs! Please report all issues you find on [https://github.com/Catrobat/Catroid/issues our issue tracker].
+* '''NOTE:''' Catroid and Paintroid are still in development. Please report all issues and feature requests you find on [https://github.com/Catrobat/Catroid/issues our issue tracker].
