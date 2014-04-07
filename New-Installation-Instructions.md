@@ -18,11 +18,6 @@ Android Studio Setup
 ![ImportProject](https://raw.github.com/wiki/Catrobat/Catroid/Installation-Instructions/AddGitRootInAndroidStudioSequence.gif)
 
 
-Android Studio Setup
-====================
-TODO:
-
-
 Intellij Setup
 ====================
 TODO:
@@ -31,6 +26,7 @@ TODO:
 Eclipse Setup
 ====================
 TODO:
+
 
 Running single tests in Android Studio
 --------------------------------------
