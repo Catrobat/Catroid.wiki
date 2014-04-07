@@ -11,11 +11,11 @@ Android Studio Setup
 4. Click Ok  
 5. Wait until the gradle setup is finished 
 
-![ImportProject](https://raw.github.com/wiki/Catrobat/Catroid/Installation-Instructions/ImportProjectInAndroidStudioSequence.png)
+![ImportProject](https://raw.github.com/wiki/Catrobat/Catroid/Installation-Instructions/ImportProjectInAndroidStudioSequence.gif)
 
 6. (Optional) Add Git root to enable VCS under Android Studio (*Settings -> VCS -> Add Root*)  
 
-![ImportProject](https://raw.github.com/wiki/Catrobat/Catroid/Installation-Instructions/AddGitRootInAndroidStudioSequence.png)
+![ImportProject](https://raw.github.com/wiki/Catrobat/Catroid/Installation-Instructions/AddGitRootInAndroidStudioSequence.gif)
 
 
 Android Studio Setup
