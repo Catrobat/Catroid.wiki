@@ -1,10 +1,44 @@
-Cloning and Building
-======================
+Getting the Project files
+=========================
+Clone the files from our github page.
+If you don't know how to use git or github click [here](http://try.github.io/) for an interactive tutorial.
+
+Note about Gradle
+=================
+We use a gradle based build system.
+Generally if you use an IDE like Android Studio or Eclipse you probabably won't notice this much.
+But there are a few points you should know:
+
+* All project configs like dependencies are done in the .gradle files an not directly in the IDE
+* The first time you try to compile the project gradle will download dependencies from the internet. Depending on your connection this will take a few minutes.
+* Just pressing *Play* in your IDE will only call some gradle tasks (most likely just `assembleDebug`)
+* You can directly run gradle Tasks from console (see below) or depending on your IDE from a *Gradle Tasks*-Window
 
 
+Building from console
+=====================
+**Windows user:** Substitute ./gradlew with gradlew.bat!  
+To build the catroid apk simple run `./gradlew assembleDebug`  
+You can view all available gradle tasks by running `./gradlew tasks`  
+
+
+Running tests from console
+--------------------------
+First you need to build catroid and the catroid tests by running: `./gradlew assembleDebug assembleDebugTest`  
+Then simple run `./gradlew connectedAndroidTest`  
+**WARNING** This will run **all** catroid tests which will take several hours!  
+
+### Running source tests and static checks
+* **SourceTests**  
+The sourcetests are in subproject an can be run by calling `./gradlew catroidSourceTest:test`
+* **Lint**  
+Run `./gradlew lint`
+* **Todo:** Checkstlye, pmd, findbugs
 
 Android Studio Setup
 ====================
+You can find Android Studio [here](http://developer.android.com/sdk/installing/studio.html)
+
 1. Launch Android Studio  
 2. Click on Import Project 
 3. Select the Catroid source code folder  
@@ -17,6 +51,19 @@ Android Studio Setup
 
 ![ImportProject](https://raw.github.com/wiki/Catrobat/Catroid/Installation-Instructions/AddGitRootInAndroidStudioSequence.gif)
 
+Running single tests in Android Studio
+--------------------------------------
+1. Right-click on the test-class you want to run
+2. Choose *Run-\>[YourTestClass]*
+
+![RunClass](https://raw.github.com/wiki/Catrobat/Catroid/Installation-Instructions/RunSingleClassTest-1.png)
+
+Running source tests and static checks
+--------------------------------------
+Just run the apropriate gradle tasks from the sidebar.  
+More information about running gradle tasks in Android Studio can be found [here](http://developer.android.com/sdk/installing/studio-build.html#buildProject)  
+Also see the *Building from console* section
+
 
 Intellij Setup
 ====================
@@ -28,12 +75,6 @@ Eclipse Setup
 TODO:
 
 
-Running single tests in Android Studio
---------------------------------------
-1. Right-click on the test-class you want to run
-2. Choose *Run-\>[YourTestClass]*
-
-![RunClass](https://raw.github.com/wiki/Catrobat/Catroid/Installation-Instructions/RunSingleClassTest-1.png)
 
 Problems
 ========
