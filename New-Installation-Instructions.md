@@ -9,8 +9,8 @@ We use a gradle based build system.
 Generally if you use an IDE like Android Studio or Eclipse you probabably won't notice this much.
 But there are a few points you should know:
 
-* All project configs like dependencies are done in the .gradle files an not directly in the IDE
-* The first time you try to compile the project gradle will download dependencies from the internet. Depending on your connection this will take a few minutes.
+* All project configs like dependencies are done in the .gradle files and not directly in the IDE
+* The first time you try to compile the project, gradle will download dependencies from the internet. Depending on your connection this will take a few minutes.
 * Just pressing *Play* in your IDE will only call some gradle tasks (most likely just `assembleDebug`)
 * You can directly run gradle Tasks from console (see below) or depending on your IDE from a *Gradle Tasks*-Window
 
