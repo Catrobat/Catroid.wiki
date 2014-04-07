@@ -14,10 +14,49 @@ But there are a few points you should know:
 * Just pressing *Play* in your IDE will only call some gradle tasks (most likely just `assembleDebug`)
 * You can directly run gradle Tasks from console (see below) or depending on your IDE from a *Gradle Tasks*-Window
 
+Android Studio Setup
+====================
+You can find Android Studio [here](http://developer.android.com/sdk/installing/studio.html)
+
+1. Launch Android Studio  
+2. Click on Import Project 
+3. Select the `Catroid` root source code folder (not `catroid`)
+4. Click OK  
+5. Wait until the gradle setup has finished  
+![ImportProject](https://raw.github.com/wiki/Catrobat/Catroid/Installation-Instructions/ImportProjectInAndroidStudioSequence.gif)
+6. (Optional) activate `View` - `Tool Buttons`
+7. (Optional) Add Git root to enable VCS under Android Studio (*Settings -> VCS -> Add Root*)  
+![ImportProject](https://raw.github.com/wiki/Catrobat/Catroid/Installation-Instructions/AddGitRootInAndroidStudioSequence.gif)
+
+Running single tests in Android Studio
+--------------------------------------
+1. Right-click on the test-class you want to run
+2. Choose *Run-\>[YourTestClass]*  
+![RunClass](https://raw.github.com/wiki/Catrobat/Catroid/Installation-Instructions/RunSingleClassTest-1.png)
+
+There is a know issue with some version of Android Studio. A solution can be found at the bottom of this site.
+
+Running source tests and static checks
+--------------------------------------
+Just run the appropriate gradle tasks from the Gradle Tool Window (`View` - `Tool Windows` - `Gradle`).  
+`check` will run all available static checks.  
+More information about running gradle tasks in Android Studio can be found [here](http://developer.android.com/sdk/installing/studio-build.html#buildProject)  
+Also see the *Building from console* section
+
+
+Intellij Setup
+====================
+TODO:
+
+
+Eclipse Setup
+====================
+TODO:
+
 
 Building from console
 =====================
-**Windows user:** Substitute ./gradlew with gradlew.bat!  
+**Windows user:** Substitute `./gradlew` with `gradlew.bat`!  
 To build the catroid apk simple run `./gradlew assembleDebug`  
 You can view all available gradle tasks by running `./gradlew tasks`  
 
@@ -33,57 +72,16 @@ Then simple run `./gradlew connectedAndroidTest`
 The sourcetests are in subproject an can be run by calling `./gradlew catroidSourceTest:test`
 * **Lint**  
 Run `./gradlew lint`
-* **Todo:** Checkstlye, pmd, findbugs
+* Gradle tasks for Checkstyle, PMD and Findbugs will be available in the future
 
-Android Studio Setup
-====================
-You can find Android Studio [here](http://developer.android.com/sdk/installing/studio.html)
-
-1. Launch Android Studio  
-2. Click on Import Project 
-3. Select the Catroid source code folder  
-4. Click Ok  
-5. Wait until the gradle setup is finished 
-
-![ImportProject](https://raw.github.com/wiki/Catrobat/Catroid/Installation-Instructions/ImportProjectInAndroidStudioSequence.gif)
-
-6. (Optional) Add Git root to enable VCS under Android Studio (*Settings -> VCS -> Add Root*)  
-
-![ImportProject](https://raw.github.com/wiki/Catrobat/Catroid/Installation-Instructions/AddGitRootInAndroidStudioSequence.gif)
-
-Running single tests in Android Studio
---------------------------------------
-1. Right-click on the test-class you want to run
-2. Choose *Run-\>[YourTestClass]*
-
-![RunClass](https://raw.github.com/wiki/Catrobat/Catroid/Installation-Instructions/RunSingleClassTest-1.png)
-
-Running source tests and static checks
---------------------------------------
-Just run the appropriate gradle tasks from the sidebar.  
-More information about running gradle tasks in Android Studio can be found [here](http://developer.android.com/sdk/installing/studio-build.html#buildProject)  
-Also see the *Building from console* section
-
-
-Intellij Setup
-====================
-TODO:
-
-
-Eclipse Setup
-====================
-TODO:
-
-
-
-Problems
-========
+Known Issues
+============
 See below for some Common problems and solutions.  
 If you want to talk to someone on our team you can find us via IRC on freenet in #catrobat or #catrobatdev  
 Or if you don't have an IRC client simple use the web-irc from freenode: [here](http://webchat.freenode.net/?randomnick=1&channels=%23catrobat&prompt=1)
 
 
-Android Studio Specific Problems
+Android Studio Specific Issues
 --------------------------------
 ### Wrong instrumentation runner when running a single test class
 `Unable to find instrumentation info for: ComponentInto{org.catrobat.catroid.test/android.test.InstrumentationTestRunner}`
