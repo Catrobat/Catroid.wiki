@@ -60,7 +60,7 @@ Running single tests in Android Studio
 
 Running source tests and static checks
 --------------------------------------
-Just run the apropriate gradle tasks from the sidebar.  
+Just run the appropriate gradle tasks from the sidebar.  
 More information about running gradle tasks in Android Studio can be found [here](http://developer.android.com/sdk/installing/studio-build.html#buildProject)  
 Also see the *Building from console* section
 
