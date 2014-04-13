@@ -24,8 +24,9 @@ You can find Android Studio [here](http://developer.android.com/sdk/installing/s
 4. Click OK  
 5. Wait until the gradle setup has finished  
 ![ImportProject](https://raw.github.com/wiki/Catrobat/Catroid/Installation-Instructions/ImportProjectInAndroidStudioSequence.gif)
-6. (Optional) activate `View` - `Tool Buttons`
-7. (Optional) Add Git root to enable VCS under Android Studio (*Settings -> VCS -> Add Root*)  
+6. Set `Run` - `Edit Configurations...` - `Edit Defaults` - `Android Tests` - `Specific instrumentation runner` to the value `pl.polidea.instrumentation.PolideaInstrumentationTestRunner`
+7. (Optional) activate `View` - `Tool Buttons`
+8. (Optional) Add Git root to enable VCS under Android Studio (*Settings -> VCS -> Add Root*)  
 ![ImportProject](https://raw.github.com/wiki/Catrobat/Catroid/Installation-Instructions/AddGitRootInAndroidStudioSequence.gif)
 
 Running single tests in Android Studio
@@ -93,3 +94,4 @@ If you get the above error follow these steps:
 ![EditRunConfig](https://raw.github.com/wiki/Catrobat/Catroid/Installation-Instructions/AddTestRunnerToConfig-2.png)
 3. Run again  
 ![RunClass](https://raw.github.com/wiki/Catrobat/Catroid/Installation-Instructions/RunSingleClassTest-2.png)
+4. (Optional) Set `Run` - `Edit Configurations...` - `Edit Defaults` - `Android Tests` - `Specific instrumentation runner` to the value `pl.polidea.instrumentation.PolideaInstrumentationTestRunner`
