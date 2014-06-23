@@ -7,7 +7,7 @@
 - clone the repository with command line or Github app
 - **open** as a project in Android Studio (not import!)
 - wait until Gradle has finished configuration (approx. 1 minute)
-- to constantly ignore some configuration files changed by Android Studio run `:gitSkipWorktreeForIntellijConfigFiles'` from your Gradle Tool Window
+- to constantly ignore some configuration files changed by Android Studio run `:gitSkipWorktreeForIntellijConfigFiles` from your Gradle Tool Window
 
 ## Next Steps
 - read and understand git flow ([original post by Vincent Driessen](http://nvie.com/posts/a-successful-git-branching-model/), [Tutorial by Atlassian](https://www.atlassian.com/de/git/workflows#!workflow-gitflow))
