@@ -1,13 +1,13 @@
 # Setup your working environment for contributing.
-- install [Android Studio](http://developer.android.com/sdk/installing/studio.html)
-- *if not yet*: put the link to your git installation to $PATH
+- install [Android Studio](http://developer.android.com/sdk/installing/studio.html) (version 0.6.1 or higher required)
+- Make sure git is on your `PATH`
   - Windows: http://blog.countableset.ch/2012/06/07/adding-git-to-windows-7-path/
   - Linux:
   - OSX: http://www.cyberciti.biz/faq/appleosx-bash-unix-change-set-path-environment-variable/
-- clone the repository with commandline or Github app
+- clone the repository with command line or Github app
 - **open** as a project in Android Studio (not import!)
 - wait until Gradle has finished configuration (approx. 1 minute)
-- to constantly ignore some configuration files changed by Android Studio run ':gitSkipWorktreeForIntellijConfigFiles' from your Gradle Tool Window
+- to constantly ignore some configuration files changed by Android Studio run `:gitSkipWorktreeForIntellijConfigFiles'` from your Gradle Tool Window
 
 ## Next Steps
 - read and understand git flow ([original post by Vincent Driessen](http://nvie.com/posts/a-successful-git-branching-model/), [Tutorial by Atlassian](https://www.atlassian.com/de/git/workflows#!workflow-gitflow))
@@ -31,10 +31,10 @@
 ## Notes
 - egit (Eclipse extension for git) will ignore some git settings and will make trouble with line endings!
 - You should have following path variables defined:
-  * JAVA_HOME
-  * ANDROID_HOME
-  * and your git location in PATH
+  * `JAVA_HOME`
+  * `ANDROID_HOME`
+  * and your git location in `PATH`
 
 ## Contact
-If you want to talk to someone on our team you can find us via IRC on freenet in #catrobat or #catrobatdev  
+If you want to talk to someone on our team you can find us via IRC on freenode in #catrobat or #catrobatdev  
 Or if you don't have an IRC client simple use the web-irc from freenode: [here](http://webchat.freenode.net/?randomnick=1&channels=%23catrobat&prompt=1)
