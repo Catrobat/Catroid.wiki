@@ -35,5 +35,6 @@
   * ANDROID_HOME
   * and your git location in PATH
 
+## Contact
 If you want to talk to someone on our team you can find us via IRC on freenet in #catrobat or #catrobatdev  
 Or if you don't have an IRC client simple use the web-irc from freenode: [here](http://webchat.freenode.net/?randomnick=1&channels=%23catrobat&prompt=1)
