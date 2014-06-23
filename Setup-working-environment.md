@@ -22,11 +22,11 @@
 ## Possible Errors+Solutions
 - Wrong Build-tool Version: Install Version 19.1.0 in Tools->Android->SDK Manager
 - No Access to SDK-Manager: Create a new Project, open there the SDK-Manager and Update the Build-tools
-- Everything in SDK-Manager is installed, but Gradle says it is missing?: you have more than one SDK-Manager installed. Check "$PROJECT_DIR/local.properties" which one is used
-- Cant Update Build-tools on Windows: run Android-Studio as Administrator
-- "Exception: null: null": Update Android Studio to Version 6.0
+- Everything in SDK-Manager is installed, but Gradle says it is missing?: you have more than one SDK-Manager installed. Check `$PROJECT_DIR/local.properties` which one is used
+- Cant Update Build-tools on Windows: run Android Studio as Administrator
+- "Exception: null: null": Update Android Studio to Version 0.6.1 or higher
 - Can't create Emulator Device: Spaces in Emulator name?
-- In commandline: "gradle not found"? Maybe Gradle is not installed. Then you should use "./gradlew assembleDebug" or "gradlew.bat assembleDebug" instead
+- In command line: "gradle not found"? Maybe Gradle is not installed. Then you should use `./gradlew assembleDebug` or `gradlew.bat assembleDebug` instead
 
 ## Notes
 - egit (Eclipse extension for git) will ignore some git settings and will make trouble with line endings!
