@@ -4,6 +4,7 @@
   - Windows: http://blog.countableset.ch/2012/06/07/adding-git-to-windows-7-path/
   - Linux:
   - OSX: http://www.cyberciti.biz/faq/appleosx-bash-unix-change-set-path-environment-variable/
+- optional: restart Android Studio
 - clone the repository with command line or Github app
 - **open** as a project in Android Studio (not import!)
 - wait until Gradle has finished configuration (approx. 1 minute)
