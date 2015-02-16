@@ -1,6 +1,6 @@
 == Download and install ==
 
-* To install the latest versions of Catroid and [https://github.com/Catrobat/Paintroid Paintroid] apps on your Android phone, follow the download links on http://developer.catrobat.org/ and install the latest apk files on your phone.
+* To install the latest versions of Pocket Code and [https://github.com/Catrobat/Paintroid Pocket Paint] apps on your Android phone, follow the download links on http://developer.catrobat.org/ and install the latest apk files on your phone.
 * Note: To make it possible to install it you first have to allow unknown application sources in Settings&rarr;Applications&rarr;Unknown sources on your Android device.
 * Make sure to uninstall any previous version of the apps first.
 
