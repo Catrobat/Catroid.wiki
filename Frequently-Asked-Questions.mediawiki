@@ -29,10 +29,5 @@ The resulting texts can then be imported into Paintroid to add them to other pic
 
 There are also PicSayPro and several PicSay Pro Font packages by the same company that are reasonably priced and support even much more fonts and features.
 
-
-= How to execute Catroid Programs without an Android Device =
-There is an experimental Project described at [[Catroid without Android device|Catroid without Android Device]].
-
-
 = I have another question; where can I ask? =
 Please ask questions in the [https://groups.google.com/forum/?fromgroups#!forum/catrobat Catrobat discussion group].
