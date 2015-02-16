@@ -1,8 +1,6 @@
 == Download and install ==
 
 * Install the latest versions of Pocket Code and [https://github.com/Catrobat/Paintroid Pocket Paint] apps on your Android phone [https://play.google.com/store/apps/details?id=org.catrobat.catroid Pocket Code] & [https://play.google.com/store/apps/details?id=org.catrobat.paintroid Pocket Paint]
-* Note: To make it possible to install it you first have to allow unknown application sources in Settings&rarr;Applications&rarr;Unknown sources on your Android device.
-* Make sure to uninstall any previous version of the apps first.
 
 == Sample Programs ==
 
@@ -10,6 +8,7 @@
 
 == System Requirements ==
 
-* Catroid and Paintroid should work on every phone running Android 2.3 or higher. 
+* Pocket Code should work on every phone running Android 2.3 or higher. 
+* Pocket Paint should work on every phone running Android 4.0.3 or higher.
 
-* '''NOTE:''' Catroid and Paintroid are still in development. Please report all issues and feature requests you find on [https://github.com/Catrobat/Catroid/issues our issue tracker].
+* '''NOTE:''' Pocket Code  and Pocket Paint are still in development. Please report all issues and feature requests you find on our issue tracker. Pocket Code: [https://jira.catrob.at/secure/RapidBoard.jspa?rapidView=60 here] and Pocket Paint [https://jira.catrob.at/secure/RapidBoard.jspa?rapidView=34 here].
