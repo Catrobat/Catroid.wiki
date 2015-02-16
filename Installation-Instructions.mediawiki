@@ -11,4 +11,4 @@
 * Pocket Code should work on every phone running Android 2.3 or higher. 
 * Pocket Paint should work on every phone running Android 4.0.3 or higher.
 
-* '''NOTE:''' Pocket Code  and Pocket Paint are still in development. Please report all issues and feature requests you find on our issue tracker. Pocket Code: [https://jira.catrob.at/secure/RapidBoard.jspa?rapidView=60 here] and Pocket Paint [https://jira.catrob.at/secure/RapidBoard.jspa?rapidView=34 here].
+* '''NOTE:''' Pocket Code  and Pocket Paint are still in development. Please report all issues and feature requests you find on our issue tracker. Pocket Code: [https://jira.catrob.at/secure/RapidBoard.jspa?rapidView=60 here] and Pocket Paint: [https://jira.catrob.at/secure/RapidBoard.jspa?rapidView=34 here].
