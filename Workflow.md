@@ -14,7 +14,7 @@ Example: `git pull upstream development`
 ## Make your contribution
 1. Please make your contributions on your local machine
 2. Commit them: `git commit -am "My Contribution"`
-3. If you have to rebase - use `git rebase BRANCH` where `BRANCH` is the target branch where the changes should be added. If you want more information about rebasing, please visit: http://git-scm.com/book/de/v1/Git-Branching-Rebasing
+3. If you have to rebase - use `git rebase BRANCH` where `BRANCH` is the target branch where the changes should be added. If you want more information about rebasing, please visit: http://git-scm.com/book/en/v1/Git-Branching-Rebasing (English) or http://git-scm.com/book/de/v1/Git-Branching-Rebasing (German)
 4. If you have more than one commit, create a new branch and squash your commits into it: `git merge --squash`
 5. Push your contribution to your forked repository: `git push origin BRANCH`
 
