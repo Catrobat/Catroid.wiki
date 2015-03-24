@@ -7,7 +7,7 @@ In order to contribute for the Catrobat Project, please use the following workfl
 3. Setup upstream to keep repository up to date: `git remote add upstream URL_TO_OFFICIAL_REPOSITORY`                  
 Example: `git remote add upstream https://github.com/Catrobat/Catroid.git`
 4. To update your repository use: `git pull upstream BRANCH`                                                         
-Example: `git pull upstream development`
+Example: `git pull upstream develop`
 
 > NOTE: `upstream` defines the official repository and `origin` your forked repository!
 
@@ -22,7 +22,7 @@ Example: `git pull upstream development`
 1. Visit your github site and open the forked repository
 2. Create a pull request by pressing the green button beside the branch selection field
 3. Select the source and target of the pull request                                                                       
-Example: `base fork: Catrobat/Catroid  base:development` ---- `head fork: USER/Catroid compare:development`
+Example: `base fork: Catrobat/Catroid  base:develop` ---- `head fork: USER/Catroid compare:YOUR_BRANCH`
 4. Send the pull request
 
 ## THANKS for your contribution
