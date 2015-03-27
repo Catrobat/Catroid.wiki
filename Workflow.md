@@ -21,7 +21,14 @@ Example: `git pull upstream develop`
 ## Make a Pull Request
 1. Visit your github site and open the forked repository
 2. Create a pull request by pressing the green button beside the branch selection field
-3. Select the source and target of the pull request                                                                       
+3. Select the source and target of the pull request.
+Please use the corresponding target branch: 
+
+  * For Catroid - develop
+  * Drone - feature/drone
+  * Phiro - feature/phiro_pro
+  * Lego - feature/lego_nxt     
+                                                               
 Example: `base fork: Catrobat/Catroid  base:develop` ---- `head fork: USER/Catroid compare:YOUR_BRANCH`
 4. Send the pull request
 
