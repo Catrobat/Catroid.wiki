@@ -1,5 +1,5 @@
 # Setup your working environment for contributing.
-- install [Android Studio](http://developer.android.com/sdk/installing/studio.html) (version 0.8.14 or higher required)
+- install [Android Studio](https://developer.android.com/sdk/index.html)
 - Make sure git is on your `PATH`
   - Windows: http://blog.countableset.ch/2012/06/07/adding-git-to-windows-7-path/
   - OSX: http://www.cyberciti.biz/faq/appleosx-bash-unix-change-set-path-environment-variable/
