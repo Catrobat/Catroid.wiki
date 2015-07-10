@@ -9,6 +9,14 @@
 - wait until Gradle has finished configuration (approx. 1 minute)
 - to constantly ignore some configuration files changed by Android Studio run Gradle Task `:gitSkipWorktreeForIntellijConfigFiles`
 
+## Commit guidelines
+* squash your commits to a reasonable amount (in most cases 1 commit; feature branches have more)
+* Commit message **must** follow this form: `CAT-XXXX Implemented awesome feature`
+  1. CAT-XXXX = project identifier and ticket number
+  1. followed by a `space`
+  1. First char of msg is `Uppercase`
+  1. msg length shall not exceed 60 chars for first line
+
 ## Next Steps
 - read and understand GitFlow ([original post by Vincent Driessen](http://nvie.com/posts/a-successful-git-branching-model/), [Tutorial by Atlassian](https://www.atlassian.com/de/git/workflows#!workflow-gitflow))
 - browse issues to fix from our [JIRA Backlog](https://jira.catrob.at/secure/RapidBoard.jspa?rapidView=60&view=detail)
