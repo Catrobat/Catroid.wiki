@@ -8,5 +8,6 @@
 # After creating a pull request
 
 - **Fix failing checks** on your pull request (Formatter, Jenkins)
-  - Not fixing these checks will reduce the chance that somebody will have a look on your request
+- Keep the pull request up-to-date with changes of the target branch
+- Let a team member with [write access review your code](https://github.com/orgs/Catrobat/teams/catroid)
 - Join the [discussion](https://github.com/Catrobat/Catroid/pulls)
