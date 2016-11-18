@@ -8,6 +8,6 @@
 # After creating a pull request
 
 - **Fix failing checks** on your pull request (Formatter, Jenkins)
-- Keep the pull request up-to-date with changes of the target branch
+- Fix any conflicts
 - Let a team member with [write access review your code](https://github.com/orgs/Catrobat/teams/catroid)
 - Join the [discussion](https://github.com/Catrobat/Catroid/pulls)
