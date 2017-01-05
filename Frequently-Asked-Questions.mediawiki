@@ -7,23 +7,22 @@ Please see the [[installation instructions|Installation Instructions]].
 
 
 ==== Where are projects uploaded to? ====
-Catroid projects are uploaded to [https://pocketcode.org/ pocketcode.org]
+Catroid projects are uploaded to [http://pocketcode.org/ pocketcode.org]
 
 
 ==== How can I add thumbnails to my uploaded projects? ====
-You can create a thumbnail during execution of your program by pressing the back button and selecting "Screenshot". It will be used when you upload your project to [https://pocketcode.org/ pocketcode.org]
+You can create a thumbnail during execution of your program by pressing the back button and selecting "Screenshot". It will be used in the list of downloaded programs and when you upload your project to [http://pocketcode.org/ pocketcode.org]
 
 
 ==== Who is developing Catroid? ====
-Please see the [http://developer.catrobat.org/credits credits page].
+Please see the [http://catrob.at/credits credits page].
 
 
 ==== How does Catroid differ from AppInventor? ====
-Similar to Catroid, [http://appinventor.mit.edu/ AppInventor] also allows to create Android apps using a visual programming language inspired by MIT's Scratch. The biggest difference is that Catroid allows to develop the app using only the Android device whereas AppInventor needs an additional PC to develop the app. Also, AppInventor currently is much more advanced than Catroid. Other major differences are that Catroid primarily focuses on kids as developers and that it has a community site for sharing app project code similar to Scratch's community site.
-
+Similar to Catroid, [http://appinventor.mit.edu/ AppInventor] also allows to create Android apps using a visual programming language inspired by MIT's Scratch. The biggest difference is that Catroid allows to develop the app using only the Android device whereas AppInventor needs an additional PC to develop the app. 
 
 ==== How can I add text bubbles to projects? ====
-Catrobat language version 0.992 supports say and think bubbles like in Scratch. 
+Catrobat language version 0.992 and later now support say and think bubbles like in Scratch. 
 
 If you need fancier looking bubbles for text that does not have to change, please consider using the free app [https://market.android.com/details?id=com.shinycore.picsayfree PicSay from Shinycore] which allows, among many other great features, to create a large variety of very nicely formatted text boxes, also on top of other pictures, see [https://www.google.com/search?q=picsay+android&prmd=imvns&source=lnms&tbm=isch some samples on Google Images]
 
