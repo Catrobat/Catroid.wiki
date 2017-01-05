@@ -23,7 +23,9 @@ Similar to Catroid, [http://appinventor.mit.edu/ AppInventor] also allows to cre
 
 
 ==== How can I add text bubbles to projects? ====
-Please consider using the free software [https://market.android.com/details?id=com.shinycore.picsayfree PicSay from Shinycore] which allows, among many other great features, to create a large variety of very nicely formatted text boxes, also on top of other pictures, see [https://www.google.com/search?q=picsay+android&prmd=imvns&source=lnms&tbm=isch some samples on Google Images]
+Catrobat language version 0.992 supports say and think bubbles like in Scratch. 
+
+If you need fancier looking bubbles for text that does not have to change, please consider using the free app [https://market.android.com/details?id=com.shinycore.picsayfree PicSay from Shinycore] which allows, among many other great features, to create a large variety of very nicely formatted text boxes, also on top of other pictures, see [https://www.google.com/search?q=picsay+android&prmd=imvns&source=lnms&tbm=isch some samples on Google Images]
 
 The resulting texts can then be imported into Paintroid to add them to other pictures or to make their background transparent.
 
