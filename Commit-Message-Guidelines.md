@@ -32,6 +32,11 @@ Further paragraphs come after blank lines.
 
 Details for each point and good commit message examples can be found on https://wiki.openstack.org/wiki/GitCommitMessages#Information_in_commit_messages
 
+### Things to avoid when creating commits
+* Mixing whitespace / formatting changes with functional code changes.
+* Mixing two unrelated functional changes.
+* Sending large new features in a single giant commit.
+
 ### Resources
 
 http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html<br>
