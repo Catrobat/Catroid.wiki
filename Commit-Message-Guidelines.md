@@ -37,6 +37,18 @@ Details for each point and good commit message examples can be found on https://
 * Mixing two unrelated functional changes.
 * Sending large new features in a single giant commit.
 
+### Example
+```
+CAT-1636 Order XStream XML fields by annotation
+
+The new XStreamFieldKeyOrder annotation provides an easier way to define
+a custom field order in the XML file.
+
+Only serialized (!static and !transient) fields have to be specified in
+the annotation now. If not specified, the CatroidFieldKeySorter will
+throw an exception when…
+```
+
 ### Resources
 
 http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html<br>
