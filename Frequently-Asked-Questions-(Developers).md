@@ -15,5 +15,5 @@ You can run all gradle tasks either in the
 * Terminal
   * e.g. `./gradlew checkstyle`
 * Android Studio
-  * [<img src="http://www.vogella.com/tutorials/AndroidTestingEspresso/img/xandroidstudiogradleview.png.pagespeed.ic.Bs7D2kMBzb.png" height="256">](http://www.vogella.com/tutorials/AndroidTestingEspresso/img/xandroidstudiogradleview.png.pagespeed.ic.Bs7D2kMBzb.png)<br>
+  * [<img src="https://user-images.githubusercontent.com/1794599/35117325-9aee4ef4-fc8e-11e7-8e80-ce8a5a18611c.png" height="256">](https://user-images.githubusercontent.com/1794599/35117325-9aee4ef4-fc8e-11e7-8e80-ce8a5a18611c.png)<br>
 The result can be found in the [_Gradle Console_](https://developer.android.com/studio/run/index.html#gradle-console).
