@@ -1,5 +1,5 @@
 ```
-CAT-<Jira-Ticket-ID> Short (60 chars or less) summary
+CATROID-<Jira-Ticket-ID> Short (60 chars or less) summary
 
 More detailed explanatory text. Wrap it to 72 characters. The blank
 line separating the summary from the body is critical (unless you omit
@@ -39,7 +39,7 @@ Details for each point and good commit message examples can be found on https://
 
 ### Example
 ```
-CAT-1636 Order XStream XML fields by annotation
+CATROID-42 Order XStream XML fields by annotation
 
 The new XStreamFieldKeyOrder annotation provides an easier way to define
 a custom field order in the XML file.
