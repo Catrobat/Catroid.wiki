@@ -2,6 +2,7 @@
 **1. Git**
 
 - install [git](https://git-scm.com/downloads)
+- [setup git](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
 
 Make sure git is on your `PATH` ([Windows](https://stackoverflow.com/a/26620861), [OSX](http://www.cyberciti.biz/faq/appleosx-bash-unix-change-set-path-environment-variable/))
 
