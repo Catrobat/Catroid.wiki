@@ -11,7 +11,7 @@ MANDATORY: set this git setting: `git config --global push.default simple`
 - install [Android Studio](https://developer.android.com/sdk/index.html)
 
 **3. Clone Repository**
-- open Android Stuido and select `Get from Version Control`
+- open Android Studio and select `Get from Version Control`
 - sign in with your GitHub account and select `Catrobat/Catroid`
 
 **OR**
