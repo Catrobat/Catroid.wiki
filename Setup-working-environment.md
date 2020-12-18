@@ -40,6 +40,32 @@ MANDATORY: set this git setting: `git config --global push.default simple`
   * `ANDROID_HOME`
   * and your git location in `PATH`
 
-## Contact
-If you want to talk to someone on our team you can find us via IRC on freenode in #catrobat or #catrobatdev  
-Or if you don't have an IRC client simple use the web-irc from freenode: [here](http://webchat.freenode.net/?randomnick=1&channels=%23catrobat&prompt=1)
+## How to set (global or repository-specific) username/email configuration:
+
+### globally (for each and every git repository):
+
+open git bash anywhere
+
+Set your username:
+
+`git config --global user.name "YOUR FIRST_NAME & LAST_NAME"`
+
+Set your email address:
+
+`git config --global user.email "YOUR EMAIL ADDRESS"`
+
+### repository-specific (only for catroid repository):
+
+open git bash in Catroid folder
+
+Set your username:
+
+`git config user.name "YOUR FIRST_NAME & LAST_NAME"`
+
+Set your email address:
+
+`git config user.email "YOUR EMAIL ADDRESS"`
+
+Verify your configuration by displaying your configuration file:
+
+`cat .git/config`
