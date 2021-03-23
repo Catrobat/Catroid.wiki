@@ -44,6 +44,7 @@ Make sure that there are no failing tests that are associated with your changes!
 #### Request code review
 
 In order to get your PR quickly merged let a team member with [write access review your code](https://github.com/orgs/Catrobat/teams/catroid)
-and join the [discussion](https://github.com/Catrobat/Catroid/pulls)
+and join the [discussion](https://github.com/Catrobat/Catroid/pulls)<br/>
+After the code review of a team member, your PR will be reviewed by the PO. If any changes are requested, please change them and redo the whole procedure. 
 
 ### **Repeat until merged**
