@@ -1,5 +1,5 @@
 # FAQ
-- **I am an external contributor and want my PR reviewed, what should I do?**
+- **I created a PR and want to get it reviewed, what should I do?**
   - Please leave a comment with your PR at the referring Jira ticket and ask for a review.
 
 - **I wrote a comment on the Jira ticket but nobody reviewed my ticket yet, what should I do?**
