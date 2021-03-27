@@ -1,5 +1,5 @@
 # Contributions Workflow
-In order to contribute for the Catrobat Project, please use the following workflow:
+In order to contribute to the Catrobat Project, please use the following workflow:
 
 ## Setup
 1. Fork the official repository
@@ -11,14 +11,22 @@ Example: `git pull upstream develop`
 
 > NOTE: `upstream` defines the official repository and `origin` your forked repository!
 
+
+## Choosing an issue
+1. Take a look at the open issues that are listed on Jira.
+2. Choose a ticket that you want to work on
+3. Write a comment on the ticket, so we know that you want to work on it
+
 ## Make your contribution
-1. Please make your contributions on your local machine
-2. Commit them: `git commit -am "My Contribution"`
-3. If you have to rebase - use `git rebase BRANCH` where `BRANCH` is the target branch where the changes should be added. If you want more information about rebasing, please visit: http://git-scm.com/book/en/v1/Git-Branching-Rebasing (English) or http://git-scm.com/book/de/v1/Git-Branching-Rebasing (German)
-4. If you have more than one commit, create a new branch and squash your commits into it: `git merge --squash`
-5. Push your contribution to your forked repository: `git push origin BRANCH`
+1. Create a branch named after the associated Jira ticket (e.g. CATROID-509)
+2. Make the changes for your contribution
+3. Commit them: `git commit -m "<commit message>"`, but first take a look at our[ commit message Guidelines](https://github.com/Catrobat/Catroid/wiki/Commit-Message-Guidelines)
+4. If you have to rebase - use `git rebase BRANCH` where `BRANCH` is the target branch where the changes should be added. If you want more information on rebasing, you can have a look at the [English](http://git-scm.com/book/en/v1/Git-Branching-Rebasing) or [German](http://git-scm.com/book/de/v1/Git-Branching-Rebasing) git tutorial for rebasing.
+5. If you have more than one commit, squash your commits into it: `git merge --squash` or add the changes with `git commit --amend`
+6. Push your contribution to your forked repository: `git push origin BRANCH`
 
 ## Make a Pull Request
+**Important:** For a detailed description on how to make a pull request and how to get it merged fast, please take a look at the wiki entry on [how to create a pull request](https://github.com/Catrobat/Catroid/wiki/Creating-a-pull-request).
 1. Visit your github site and open the forked repository
 2. Create a pull request by pressing the green button beside the branch selection field
 3. Select the source and target of the pull request.
@@ -28,7 +36,8 @@ Please use the corresponding target branch:
   * Phiro - feature/phiro_pro
   * Lego - feature/lego_nxt                                                                  
 Example: `base fork: Catrobat/Catroid  base:develop` ---- `head fork: USER/Catroid compare:YOUR_BRANCH`
-4. Send the pull request
+4. Send the pull request <br/>
+
 
 ## THANKS for your contribution
 
