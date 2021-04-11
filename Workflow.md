@@ -14,7 +14,7 @@ Example: `git pull upstream develop`
 
 ## Choosing an issue
 1. Take a look at the open issues that are listed on Jira.
-2. Choose a ticket that you want to work on
+2. Choose a ticket that you want to work on, first-time contributors should work on tickets tagged as TRAINING or BEGINNER
 3. Write a comment on the ticket, so we know that you want to work on it
 
 ## Make your contribution
@@ -28,7 +28,7 @@ Example: `git pull upstream develop`
 ## Make a Pull Request
 **Important:** For a detailed description on how to make a pull request and how to get it merged fast, please take a look at the wiki entry on [how to create a pull request](https://github.com/Catrobat/Catroid/wiki/Creating-a-pull-request).
 1. Visit your github site and open the forked repository
-2. Create a pull request by pressing the green button beside the branch selection field
+2. Create a pull request by pressing the green button below the branch selection field
 3. Select the source and target of the pull request.
 Please use the corresponding target branch: 
   * For Catroid - develop
