@@ -1,1 +1,0 @@
-see https://github.com/Catrobat/Catroid/blob/master/CHANGELOG.md
