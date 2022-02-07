@@ -10,6 +10,7 @@ Pocket Paint gives our users the opportunity to make their very own Pocket Code 
 ## Get involved
 Catroid is the internal name for the code base of several Catrobat coding apps for Android, e.g., Pocket Code, which can be downloaded in the [Google Play Store](https://play.google.com/store/apps/details?id=org.catrobat.catroid). You can download the source code from our previous releases [here](https://github.com/Catrobat/Catroid/releases). We are always happy about motivated developers that share our vision and make our apps even better. This wiki will help you to get started as a contributor to the Catroid projects.
 ### First steps
+* [[How to do Catrobat language tests]]
 * [Setup working enviornment](https://github.com/Catrobat/Catroid/wiki/Setup-working-environment)
 * [The catrobat Workflow](https://github.com/Catrobat/Catroid/wiki/Workflow)
 * [Our commit message Guidelines](https://github.com/Catrobat/Catroid/wiki/Commit-Message-Guidelines)
