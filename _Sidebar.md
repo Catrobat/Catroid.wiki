@@ -3,9 +3,9 @@
 ## [[Home]]
 
 ## First Steps
-[[Setup working enviornment]]
-[[How to do Catrobat language tests]]
-[[Commit Message Guidelines]]
-[[Creating a pull request]]
-[[Workflow]]
-[[Frequently Asked Questions (Developers)]]
+* [[Setup working enviornment]]
+* [[How to do Catrobat language tests]]
+* [[Commit Message Guidelines]]
+* [[Creating a pull request]]
+* [[Workflow]]
+* [[Frequently Asked Questions (Developers)]]
