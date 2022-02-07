@@ -1,4 +1,3 @@
-![catrobat_logo](https://user-images.githubusercontent.com/37344900/152771245-cb940800-77ad-40d3-a451-b875488ea53f.png)</br>
 # Welcome to the Catroid wiki for Developers!
 ## Our mission
 The nonprofit Catrobat project aims at developing solutions which inspire teenagers and kids to learn coding, get creative and be prepared for the digital future of our world. Simple logical processes, creative solutions and easily understandable connections are essential in the world of tomorrow. Our vision is to provide young people with the chance to include these principles in their everyday digital-life. We believe that free, age-based and motivating software, which can be used directly by teenagers, or in education, is essential in order to prepare the next generation for their future.
