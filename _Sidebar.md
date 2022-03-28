@@ -3,7 +3,7 @@
 * [[Home]]
 * [[Setup working environment]]
 * [[How to do Catrobat language tests]]
-* [[Commit Message Guidelines]]
+* [[Branch and Commit Message Guidelines]]
 * [[Creating a pull request]]
 * [[Workflow]]
 * [[Frequently Asked Questions (Developers)]]
