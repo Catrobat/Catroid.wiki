@@ -1,3 +1,9 @@
+# Naming convention
+Just like any other bigger project we follow certain naming convention to make the gitflow more consistent and our codebase more maintainable for all contributors. Most of the variable naming is already checked by Jenkins, however there is also a branch naming convention as well as commit message guidelines.
+## Branch
+In order to get your branch merged you need to follow our branch naming convention. The branch name is the ticket prefix just like the commit prefix. 
+For the ticket CATROID-100 on Jira you just name the branch `CATROID-100` without any further comments.
+## Commit
 ```
 CATROID-<Jira-Ticket-ID> Short (60 chars or less) summary
 
