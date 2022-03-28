@@ -13,7 +13,7 @@ Catroid is the internal name for the code base of several Catrobat coding apps f
 * [[How to do Catrobat language tests]]
 * [Setup working enviornment](https://github.com/Catrobat/Catroid/wiki/Setup-working-environment)
 * [The catrobat Workflow](https://github.com/Catrobat/Catroid/wiki/Workflow)
-* [Our commit message Guidelines](https://github.com/Catrobat/Catroid/wiki/Commit-Message-Guidelines)
+* [Our commit message Guidelines](https://github.com/Catrobat/Catroid/wiki/Branch-and-Commit-Message-Guidelines)
 * [Creating a pull request](https://github.com/Catrobat/Catroid/wiki/Creating-a-pull-request)
 
 For further information and questions take a look at our [FAQ for Developers](https://github.com/Catrobat/Catroid/wiki/Frequently-Asked-Questions-(Developers)).
