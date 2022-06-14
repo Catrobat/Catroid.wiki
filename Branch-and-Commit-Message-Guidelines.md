@@ -17,6 +17,9 @@ Further paragraphs come after blank lines.
 - Typically a hyphen or asterisk is used for the bullet, followed by a
   single space. Use a hanging indent.
 ```
+Before doing a commit, make sure to set the copyright in the file header to the current year if this is not the case. This can also be done during the commit flow of android studio on the right side under: -> before commit -> Update copyright 
+
+![before commit settings](https://user-images.githubusercontent.com/37344900/173610661-66750434-5ea5-447c-84f7-f6a920b86ded.png)
 
 ### Rules of a great git commit message style
 * Separate subject from body with a blank line
